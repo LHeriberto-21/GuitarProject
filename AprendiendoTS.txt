@@ -1,0 +1,10 @@
+inferir el tipo de dato
+
+Primitive types
+--- tipos de datos soportados por TS - String, number, boolean, null, undefined
+
+const [auth, setAuth] = useState(20) 
+Depende del tipo de dato de useState, es como el estado cambiará. 
+
+Inline type
+--- 
